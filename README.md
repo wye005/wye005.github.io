@@ -3,6 +3,13 @@
 一个纯静态单页站点，只有一个 `index.html`，无任何外部依赖（不依赖 Google Fonts / CDN，国内访问不受拖累）。
 自带浅色 / 深色主题切换、进场动画、响应式布局。
 
+## 已上线（2026-12-28）
+
+- 访问地址：https://wye005.github.io/
+- 仓库：https://github.com/wye005/wye005.github.io （公开仓库，Pages 已开启，分支 `main` / 根目录）
+- 后续改内容只需三步：改 `index.html` → `git add . && git commit -m "update"` → `git push`，等 1 分钟自动重新发布。
+- 绑定自有域名：Settings → Pages → Custom domain 填 `me.你的域名`，再到域名 DNS 加 `CNAME` 记录指向 `wye005.github.io`。
+
 ---
 
 ## 一、先改内容（5 分钟）
